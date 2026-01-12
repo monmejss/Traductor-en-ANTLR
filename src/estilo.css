@@ -1,0 +1,66 @@
+/*  Fondo general  */
+.root {
+    -fx-background-color: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+    -fx-font-family: "Century Gothic";
+}
+
+/*  Título general  */
+.label {
+    -fx-font-family: "Century Gothic";
+    -fx-font-weight: bold;
+}
+
+/*  Título especial pantalla de inicio  */
+.label.titulo-inicio {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a148c;
+    -fx-effect: dropshadow(gaussian, rgba(74, 20, 140, 0.5), 8, 0.5, 2, 2);
+}
+
+/*  Área de entrada (código)  */
+.text-area.input-area {
+    -fx-control-inner-background: #1e1e1e;
+    -fx-text-fill: white;               
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 14px;
+    -fx-highlight-fill: #ffb74d;         
+    -fx-highlight-text-fill: black;
+}
+
+/*  Área de salida  */
+.text-area.output-area {
+    -fx-control-inner-background: #ffffff;
+    -fx-text-fill: black;
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 14px;
+}
+
+/*  Mensajes de error  */
+.text-area.error {
+    -fx-control-inner-background: #ffebee;
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}
+
+/*  Botones (todos iguales)  */
+.button {
+    -fx-background-color: linear-gradient(to bottom, #7b1fa2, #4a148c);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 8 20;
+    -fx-font-family: "Century Gothic";
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(74, 20, 140, 0.3), 5, 0.3, 0, 1);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #9c27b0, #6a1b9a);
+    -fx-effect: dropshadow(gaussian, rgba(74, 20, 140, 0.6), 10, 0.5, 0, 3);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #6a1b9a, #4a148c);
+}
+
